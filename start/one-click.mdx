@@ -1,0 +1,86 @@
+---
+title: "用 Faro 一键配置 Codex 和 Claude Code"
+sidebarTitle: "一键配置器"
+description: "从安装客户端到首次打开工具。已有 Codex 或 Claude Code 的用户可以保留原来的安装。"
+icon: "zap"
+---
+
+[下载 Faro 客户端](https://app.faroapi.com/#download) · [注册 Faro 账号](https://faroapi.com/register) · [让 AI 带我操作](/start/ask-ai)
+
+## 安装并登录
+
+<Tabs>
+  <Tab title="Windows">
+    在下载页选 **Windows**，双击安装程序，跟随提示打开 Faro。适用于 64 位 Windows 10 和 11。
+  </Tab>
+  <Tab title="macOS">
+    打开苹果菜单里的 **关于本机**。如果是 Apple 芯片，下载 Mac 版，打开 `Faro.dmg`，把 Faro 拖进 **应用程序**。
+
+    Intel 芯片的 Mac 暂不支持这版客户端，可以查看 [其他工具](/start/install-tools)。
+  </Tab>
+  <Tab title="Linux">
+    在下载页选 **Linux**。Ubuntu 和 Debian 可以选择 `.deb` 安装包，Fedora 可以选择 `.rpm` 安装包。安装完成后从应用列表打开 Faro。
+  </Tab>
+</Tabs>
+
+用 **Faro 用户名或邮箱** 和密码登录。如果你开了两步验证，按提示输入验证码。新用户无需手动创建 API Key。
+
+## 在工作台选择工具
+
+点击左侧 **工作台**，在顶部选 **Codex** 或 **Claude Code**。两者分别配置，只做你要用的那一项即可。
+
+<Frame caption="Faro 0.7.9 工作台演示截图，账号、余额和状态均为模拟数据">
+  <img className="block dark:hidden" src="/images/workbench-light.png" alt="工作台顶部为工具选择，下方为一键配置按钮" />
+  <img className="hidden dark:block" src="/images/workbench-dark.png" alt="深色工作台中的工具选择和一键配置按钮" />
+</Frame>
+
+<Tabs>
+  <Tab title="Codex">
+    <Steps>
+      <Step title="选择分组和模型">
+        点击 **一键配置**，选择账号可用的 **分组**，再从列表选择 **模型**。如果有 **推理强度**，首次使用可保留默认值。想用中文界面就打开 **Codex 界面使用中文**。
+
+        <Frame caption="Faro 0.7.9 演示截图，分组和模型以你的账号为准">
+          <img className="block dark:hidden" src="/images/codex-light.png" width="400" alt="Codex 配置窗口中的分组、模型、推理强度和保存按钮" />
+          <img className="hidden dark:block" src="/images/codex-dark.png" width="400" alt="深色 Codex 配置窗口中的保存并配置按钮" />
+        </Frame>
+      </Step>
+      <Step title="保存并配置">
+        点击 **保存并配置**。如果没安装 Codex，按提示完成安装。等到窗口显示 **配置完成**。
+      </Step>
+      <Step title="打开 Codex">
+        点击 **启动 Codex**。如显示 **重启 Codex**，先等正在执行的任务结束，保存工作再重启。回到工作台可看到 **Codex 已配置**。
+      </Step>
+    </Steps>
+
+    如果看到 **本机转换运行中**，请让 Faro 在后台继续运行。这个功能会在本机转发当前模型的请求。
+  </Tab>
+  <Tab title="Claude Code">
+    <Steps>
+      <Step title="设置默认模型">
+        点击 **一键配置**，选择 **分组**，再选 **默认模型**。按 [模型广场](https://faroapi.com/pricing) 中的完整名称核对后缀。
+
+        <Frame caption="Faro 0.7.9 演示截图，分组和模型以你的账号为准">
+          <img className="block dark:hidden" src="/images/claude-light.png" width="400" alt="Claude Code 配置窗口中的分组、默认模型与保存按钮" />
+          <img className="hidden dark:block" src="/images/claude-dark.png" width="400" alt="深色 Claude Code 配置窗口中的默认模型与保存按钮" />
+        </Frame>
+      </Step>
+      <Step title="安装并保存">
+        点击 **保存并配置**。如果还没安装 Claude Code，客户端会提示下载和安装。选择 **仅写配置** 会跳过安装，首次使用建议直接保存并配置。
+      </Step>
+      <Step title="重新打开 Claude Code">
+        工作台显示 **Claude Code 已配置** 后，确认下方的 Claude Code 显示 **已安装**。重新打开 Claude Code，在项目目录开始新会话。
+
+        如果看到 **复制启动命令**，点击复制，在 Windows 的 PowerShell 或 Mac、Linux 的终端中粘贴并运行。
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+## 确认接入结果
+
+打开工具新建对话，确认当前模型。使用后到 [使用日志](https://faroapi.com/console/log) 核对时间和模型名，可以确认请求是否经过 Faro。
+
+如果你的界面和截图有差异，先看左侧 **安装与更新**，确认客户端版本。遇到连接问题可打开 **服务状态** 查看当前情况。
+
+[找不到模型](/start/models) · [配置后仍无法使用](/help/errors) · [恢复原设置](/start/recovery)

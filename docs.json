@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Faro API",
-  "description": "用 Codex++ 或 CC Switch 配置 Faro：填地址和密钥，获取模型，保存使用。",
+  "description": "在电脑上一键配置 Codex 和 Claude Code，学习如何切换模型、查用量和排查连接问题。",
   "colors": {
     "primary": "#155EEF",
     "light": "#155EEF",
@@ -78,7 +78,7 @@
     "library": "lucide"
   },
   "search": {
-    "prompt": "搜索工具、配置或报错…"
+    "prompt": "搜索一键配置、模型、用量或报错…"
   },
   "contextual": {
     "options": [
@@ -93,25 +93,33 @@
         "default": true,
         "groups": [
           {
-            "group": "开始使用",
+            "group": "快速开始",
             "pages": [
               "index",
-              "start/api-key",
+              "start/one-click",
               "start/ask-ai"
             ]
           },
           {
-            "group": "选择 API 管理器",
+            "group": "日常使用",
             "pages": [
-              "tools/cc-switch",
-              "tools/codex-plus"
+              "start/models",
+              "account/wallet",
+              "start/recovery"
             ]
           },
           {
-            "group": "需要帮助时",
+            "group": "其他接入方式",
             "pages": [
-              "start/install-tools",
-              "account/wallet",
+              "start/api-key",
+              "tools/cc-switch",
+              "tools/codex-plus",
+              "start/install-tools"
+            ]
+          },
+          {
+            "group": "遇到问题",
+            "pages": [
               "help/errors",
               "help/contact"
             ]
@@ -123,12 +131,16 @@
   "navbar": {
     "links": [
       {
+        "label": "一键客户端",
+        "href": "https://app.faroapi.com/"
+      },
+      {
         "label": "模型广场",
         "href": "https://faroapi.com/pricing"
       },
       {
         "label": "模型监控",
-        "href": "https://faroapi.com/about"
+        "href": "https://status.faroapi.com/"
       }
     ],
     "primary": {
@@ -156,8 +168,8 @@
         "header": "使用帮助",
         "items": [
           {
-            "label": "第一次使用",
-            "href": "/"
+            "label": "一键配置",
+            "href": "/start/one-click"
           },
           {
             "label": "排查报错",

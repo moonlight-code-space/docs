@@ -1,21 +1,25 @@
 ---
-title: "让 AI 带你配置"
-sidebarTitle: "让 AI 教你"
-description: "用你已经能聊天的 AI，一次只学一步。"
+title: "让 AI 带你一步步配置"
+sidebarTitle: "让 AI 带我操作"
+description: "把下面一段话和对应的教程发给你已经能用的 AI，每次只做一步。"
+icon: "message-circle"
 ---
 
-打开豆包、ChatGPT 等你已经能用的 AI，把 [CC Switch 教程](/tools/cc-switch) 或 [Codex++ 教程](/tools/codex-plus) 发给它，再复制下面这段话。
+<Tabs>
+  <Tab title="Faro 一键配置器">
+    [打开一键配置教程](/start/one-click)，复制页面链接，和下面这段话一起发送。
 
-<Prompt description="让 AI 一步步教你" actions={["copy"]}>
-请按这份 Faro 教程带我配置。先问我电脑系统、用 Codex++ 还是 CC Switch。按填地址和密钥、获取模型、选择模型、保存并启用的顺序，一次只教一步，等我确认再继续。密钥由我自己填写。
-</Prompt>
+    <Prompt description="让 AI 带我使用一键配置器" actions={["copy"]}>
+    请按这份 Faro 教程，先问我电脑系统、准备使用 Codex 还是 Claude Code、是否已经安装。带我在工作台选择工具、分组和模型，保存并检查配置结果。每次只说一步，告诉我应该看到什么，等我确认后继续。登录和验证码由我自己处理。重启前提醒我先保存任务。
+    </Prompt>
+  </Tab>
+  <Tab title="已有管理器">
+    复制 [CC Switch 教程](/tools/cc-switch) 或 [Codex++ 教程](/tools/codex-plus) 的链接，和下面这段话一起发送。
 
-链接打不开时，点教程上方 **复制页面**，把正文贴给 AI。
+    <Prompt description="让 AI 带我配置管理器" actions={["copy"]}>
+    请先确认我用的系统、管理器和目标工具，再按这份教程指导我填写地址、获取模型、选择完整型号、保存和启用。一次只教一步，等我确认后继续。保留原来的供应商配置，密钥由我自行输入，不要让我把密钥发到聊天里。
+    </Prompt>
+  </Tab>
+</Tabs>
 
-## AI 能直接操作电脑时
-
-<Prompt description="让 AI 帮你操作" actions={["copy"]}>
-请按 Faro 教程，在我指定的 Codex++ 或 CC Switch 中添加 Faro、获取模型、选好并启用。密钥由我自己输入。保留原配置，不改你当前任务使用的账号。完成后打开对应工具，告诉我配置结果。
-</Prompt>
-
-AI 说的按钮找不到，就发一张**隐藏密钥**的截图，让它按你实际看到的界面继续。
+如果 AI 打不开链接，点击教程上方的 **复制页面**，把正文贴过去。发截图前遮住账号、验证码和密钥。

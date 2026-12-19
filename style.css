@@ -9,3 +9,27 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC"
 .faro-setup code { word-break: break-word; font-size: .76rem; }
 .dark { --faro-ink: #f3f4f6; --faro-line: #303641; --faro-tint: #151d2b; }
 @media (max-width: 640px) { .faro-setup { grid-template-columns: 1fr; } .faro-setup > div + div { border-left: 0; border-top: 1px solid var(--faro-line); } }
+
+/* 只作用于入门页。系统深色、触屏和减少动效偏好均可用。 */
+.faro-entry { display:flex; position:relative; align-items:center; isolation:isolate; overflow:hidden; margin:1.5rem 0 1.25rem; padding:clamp(1.15rem,3vw,2rem); border-radius:18px; border:1px solid var(--faro-line); background:var(--faro-tint); }
+.faro-entry .faro-intro { position:relative; z-index:1; width:76%; }
+.faro-entry .faro-intro h2 { margin:0; padding:0; font-size:clamp(1.25rem,2vw,1.48rem); color:var(--faro-ink); letter-spacing:-.03em; line-height:1.35; border:0; }
+.faro-entry .faro-intro p { margin:.55rem 0 1.2rem; font-size:.95rem; line-height:1.85; }
+.faro-actions { display:flex; gap:.9rem 1.25rem; align-items:center; flex-wrap:wrap; }
+.faro-entry .faro-actions a { display:inline-flex; align-items:center; gap:.5rem; color:var(--faro-ink); font-weight:600; font-size:.9rem; text-decoration:none; background:none; border:0; }
+.faro-entry .faro-actions a:first-child { border-radius:.65rem; color:white; background:#155eef; padding:.6rem .95rem; }
+.faro-entry .faro-actions a:first-child:hover { background:#104dc7; }
+.faro-actions a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+.faro-signal { position:absolute; right:13%; top:50%; height:0; width:0; display:grid; place-items:center; pointer-events:none; }
+.faro-signal > span, .faro-entry .faro-signal img { position:absolute; margin:0; inset:auto; max-width:none; transform:rotate(-35deg); width:9rem; height:5rem; border:1px solid #3778f850; border-radius:50%; }
+.faro-signal > span:nth-child(2) { width:14rem; height:8rem; opacity:.67; }
+.faro-signal > span:nth-child(3) { width:19rem; height:11rem; opacity:.44; }
+.faro-signal > span:first-child::before { content:''; position:absolute; background:#3276fe; border-radius:50%; height:7px; width:7px; right:-4px; top:47%; box-shadow:0 0 0 4px #3778f81a; }
+.faro-entry .faro-signal img { width:3.2rem; height:3.2rem; transform:none; border:0; border-radius:0; }
+@media (max-width: 720px) { .faro-entry .faro-intro {width:100%;} .faro-signal {display:none;} .faro-entry .faro-actions a {font-size:.85rem;} }
+@media (prefers-reduced-motion:no-preference) {
+  .faro-actions a span { transition:transform .18s ease-out; }
+  .faro-actions a:hover span {transform:translateX(3px);}
+  .faro-signal > span {transition:transform .6s cubic-bezier(.22,.68,.23,1);}
+  .faro-entry:hover .faro-signal > span {transform:rotate(-27deg);}
+}

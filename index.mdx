@@ -1,47 +1,44 @@
 ---
-title: "用 Faro 配好你的 AI 工具"
+title: "开始使用 Faro API"
 sidebarTitle: "从这里开始"
-description: "填地址和密钥，获取模型，选好后保存使用。"
+description: "在电脑上配置 Codex 或 Claude Code，选择要用的模型。"
 icon: "house"
 ---
 
-## 不会操作？让 AI 一步步教你
+<div className="faro-entry">
+  <div className="faro-intro">
+    <h2>Faro 一键配置器</h2>
+    <p>登录 Faro 账号，在工作台选好工具和模型，点击 <strong>保存并配置</strong>。客户端会帮你填写地址和密钥。</p>
+    <div className="faro-actions">
+      <a href="/start/one-click">查看图文教程 <span aria-hidden="true">→</span></a>
+      <a href="https://app.faroapi.com/#download">下载客户端 <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div className="faro-signal" aria-hidden="true"><span/><span/><span/><img src="/favicon.svg" alt="" noZoom /></div>
+</div>
 
-把这页发给豆包、ChatGPT 等你正在用的 AI，让它带你配置。
+想让 AI 陪你操作？[复制分步提示词](/start/ask-ai)，发给你已经能使用的 AI。
 
-<Prompt description="复制这段话，和教程一起发给 AI" actions={["copy"]}>
-请按这份 Faro 教程带我配置。先问我电脑系统、用 Codex++ 还是 CC Switch。按填地址和密钥、获取模型、选择模型、保存并启用的顺序，一次只教一步，等我确认再继续。密钥由我自己填写。
-</Prompt>
-
-AI 打不开链接时，点 **复制页面**，把正文发给它。**不要发送密钥。**
-
-## 第一步：准备地址和密钥
-
-**默认填写通用地址，不带 `/v1`。** 只有配置 Codex（GPT）时，按管理器要求使用带 `/v1` 的地址。
-
-| 配置情况 | Base URL |
-| --- | --- |
-| 常规配置（默认） | `https://faroapi.com/` |
-| Codex / GPT 配置（按管理器要求） | `https://faroapi.com/v1` |
-
-**API Key** 在 [Faro → 令牌管理](https://faroapi.com/console/token) 中创建和复制。[不会创建？看这里](/start/api-key)。
-
-## 第二步：打开你的 API 管理器
-
-选择你正在用的管理器：
+## 已经配好了？
 
 <CardGroup cols={2}>
-  <Card title="CC Switch" icon="toggle-right" href="/tools/cc-switch">选择 Codex 或 Claude Code，填地址和密钥，再获取模型。</Card>
-  <Card title="Codex++" icon="monitor" href="/tools/codex-plus">打开管理工具，添加 Faro，获取模型后保存使用。</Card>
+  <Card title="选模型与查价格" icon="layers" href="/start/models">找完整模型名，刷新列表，切换到新模型。</Card>
+  <Card title="查看余额与用量" icon="wallet" href="/account/wallet">看每天用了多少，核对每次调用的费用。</Card>
+  <Card title="恢复原配置" icon="history" href="/start/recovery">换回接入前的设置，区分两种工具的操作。</Card>
+  <Card title="连接问题排查" icon="activity" href="/help/errors">从登录、模型列表或具体报错开始检查。</Card>
 </CardGroup>
 
-还没安装？看 [下载与打开工具](/start/install-tools)。
+## 已经在用其他管理器？
 
-## 第三步：获取模型，选好后使用
+沿用现有工具即可。先 [创建 API Key](/start/api-key)，再按 [CC Switch](/tools/cc-switch) 或 [Codex++](/tools/codex-plus) 的步骤配置。选择好模型后保存并启用。
 
-1. 在管理器里填好 **Base URL** 和 **API Key**。
-2. 点击 **获取模型列表**；Codex++ 中叫 **从上游获取**。
-3. 打开 [模型广场](https://faroapi.com/pricing)，看好想用的模型和价格，再回到列表选中**一模一样的名字**，后缀也保留。
-4. 保存，再点 **启用** 或 **使用**。重新打开对应的 AI 工具，新建对话即可。
+<Accordion title="查看 Base URL 填法">
+  默认填写通用地址，不带 `/v1`。配置 Codex（GPT）时，按管理器要求选择带 `/v1` 的地址。
 
-不能正常使用？看 [常见问题](/help/errors)。
+  | 使用场景 | Base URL |
+  | --- | --- |
+  | 通用地址 | `https://faroapi.com/` |
+  | Codex（GPT）需要 `/v1` 时 | `https://faroapi.com/v1` |
+
+  已经填过 `/v1` 的地方不要重复添加。若你使用 Faro 一键配置器，可以跳过这一项。
+</Accordion>

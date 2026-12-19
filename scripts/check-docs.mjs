@@ -56,6 +56,15 @@ for (const page of publishedPages) {
   }
 }
 for (const asset of [config.logo.light, config.logo.dark, config.favicon]) assert(existsSync(join(root,asset.slice(1))), `missing asset ${asset}`);
+assert.equal(pages[1], 'start/one-click', 'keep first-party quick start first');
+assert(read('index.mdx').includes('/start/one-click') && read('index.mdx').includes('/start/ask-ai'));
+for (const path of ['start/one-click','start/recovery','start/models']) {
+  assert(pages.includes(path), 'missing client guide: ' + path);
+  const text = read(path+'.mdx');
+  for (const name of ['Codex', 'Claude Code']) assert(text.includes(name), path+' missing '+name);
+  for (const [,src] of text.matchAll(/src="(\/images\/[^"]+)"/g)) assert(existsSync(join(root,src.slice(1))), 'missing image '+src);
+}
+assert(config.navbar.links.some(item => item.href === 'https://status.faroapi.com/'));
 assert.deepEqual(pages.filter(p => p.startsWith('tools/')), ['tools/cc-switch', 'tools/codex-plus'], 'only two API manager entries');
 assert(read('index.mdx').includes('https://faroapi.com/`') && read('index.mdx').includes('https://faroapi.com/v1`'), 'both dashboard addresses must be explicit');
 assert(read('index.mdx').includes('默认填写通用地址，不带') && read('index.mdx').includes('按管理器要求'), 'general base URL must be default, Codex must be scoped');

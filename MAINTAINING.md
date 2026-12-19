@@ -17,7 +17,7 @@
 
 - Palette: Faro Blue #155EEF, Ink #111827, Paper #FFFFFF, Line #E4E7EC, Tint #F5F8FF；深色高亮 #70A5FF。
 - Type: 系统字体 / PingFang SC / Microsoft YaHei；代码使用文档引擎等宽字体，不额外下载字体。
-- Layout: 左侧按用户任务分组，中间正文，右侧本页目录。入口先给 CC Switch / Codex++，不以接口名堆满首页。
+- Layout: 左侧按用户任务分组，中间正文，右侧本页目录。入口先给 Faro 一键配置器，保留 CC Switch / Codex++，不以接口名堆满首页。
 - Signature: 地址、密钥、模型三格填写提示。内页保持原生 Steps/Tabs/Table/Code 的交互，不画假输入框误导用户。
 - Depth: 细边框和轻底色，避免大面积渐变、营销标语、过多警告卡和所有卡片一模一样。
 - Spacing: 以 4 / 8 像素递进；手机三格纵排。明暗主题保持正文对比度和同一信息层级。
@@ -48,6 +48,12 @@ Mintlify 搜索和内置云助手依赖站点服务，不会自动为未推送�
 - CC Switch 官方用户手册，最新 release 检查为 v3.20.2；本机为 v3.20.0。
 - Codex++ 是 BigPizzaV3/CodexPlusPlus 桌面管理工具，核对发布版 v1.2.56。B 站下载页指向该项目，不采用同名 yuguorui 命令行分支教程。Base URL 以实际 Responses 路径构造为依据，不拿模型列表自动补路径行为推断配置正确。
 - 官方 Codex / Claude Code / Cline / OpenAI SDK 说明，链接在各页。第三方线路能力需独立确认，不将官方功能支持直接等同于 Faro 所有模型支持。
+
+## 客户端文档更新
+
+- 下载与系统支持以客户端官网为准。按钮和流程对照客户端工作台、配置弹窗及诊断页。当前示例取自 0.7.9 内置演示环境，账号和分组均为模拟数据。
+- 启动与配置步骤在 `start/one-click.mdx`，模型更新在 `start/models.mdx`，账号恢复在 `start/recovery.mdx`。价格与监控分别指向主站广场和独立监控站。
+- 更新一键配置器时，按两个工具分别检查安装、登录、保存、重启和恢复。截图使用演示状态，保留浅色和深色两套。已有地址保持可达。
 
 ## 发布边界
 
